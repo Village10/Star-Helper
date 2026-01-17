@@ -1,22 +1,13 @@
 import Typography from '@mui/material/Typography'
 import Box from '@mui/material/Box'
-import Grid from '@mui/material/Grid2'
+import Grid from '@mui/material/Grid'
 
-import CombatSettings from './sections/CombatSettings'
-import CharactersSettings from './sections/CharactersSettings'
-import NotesSettings from './sections/NotesSettings'
-import SearchSettings from './sections/SearchSettings'
 import ConfirmationSettings from './sections/ConfirmationSettings'
-import MiscellaneousSettings from './sections/MiscellaneousSettings'
-import {Dispatch, SetStateAction} from "react";
 
-interface SettingsProps {
-    setWikiData: Dispatch<SetStateAction<{ name: string, tags: string[] }[] | null>>
-}
+interface SettingsProps {}
 
-export default function Settings({ setWikiData }: SettingsProps) {
+export default function Settings({}: SettingsProps) {
 
-	// TODO: Add confirmation for clearing all data
 	return (
 		<Box
 			sx={{ width: '100%' }}
@@ -34,13 +25,6 @@ export default function Settings({ setWikiData }: SettingsProps) {
 				columnSpacing={2}
 			>
 				<ConfirmationSettings />
-				<CombatSettings />
-				<CharactersSettings />
-				<NotesSettings />
-				<SearchSettings
-					{...{setWikiData}}
-				/>
-				<MiscellaneousSettings />
 			</Grid>
 		</Box>
 	)

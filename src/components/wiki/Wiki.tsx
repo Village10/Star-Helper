@@ -14,7 +14,7 @@ interface SearchProps {
     wikiData: { name: string, tags: string[] }[] | null
 }
 
-export default function Search({search, setSearch, wikiData}: SearchProps) {
+export default function Wiki({search, setSearch}: SearchProps) {
 
 	const [searchResult, setSearchResult] = useState<string |null>(null)
 
@@ -23,29 +23,9 @@ export default function Search({search, setSearch, wikiData}: SearchProps) {
 			executeSearch(search)
 			setSearch('')
 		}
-	})
+	}, [])
 
-	function executeSearch(newValue: string) {
-		const storableValue = toStorable(newValue)
-		const cache = storage('get', '', 'search-cache') || {}
-		if (cache[storableValue]) {
-			setSearchResult(cache[storableValue])
-		} else {
-			getDoc(doc(db, 'wiki-data', storableValue)).then((res) => {
-				if (res.exists()) {
-					const data = res.data().html
-					setSearchResult(data)
-					cache[storableValue] = data
-					if (Object.keys(cache).length > 10) {
-						delete cache[Object.keys(cache)[0]]
-					}
-					storage('set', cache, 'search-cache')
-				} else {
-					console.error('Could not find ', storableValue)
-				}
-			})
-		}
-	}
+	function executeSearch(newValue: string) {}
 
 	return (
 		<>
@@ -54,7 +34,7 @@ export default function Search({search, setSearch, wikiData}: SearchProps) {
 				align='center'
 				style={{ marginBottom: 20 }}
 			>
-				Search
+				Wiki
 			</Typography>
 			<Stack
 				spacing={2}
@@ -66,26 +46,25 @@ export default function Search({search, setSearch, wikiData}: SearchProps) {
 					freeSolo
 					onChange={(_event, newValue) => {
 						if (newValue) {
-							document.getElementById('search-bar')?.blur()
+							document.getElementById('wiki-bar')?.blur()
 							executeSearch(newValue)
 						}
 					}}
 					autoFocus
-					options={wikiData ? wikiData.map((item) =>
-						item.tags.includes('monster') ? item.name + ' (Monster)' : item.name) : ['Loading...']}
+					options={['Coming Soon!']}
 					renderInput={(params) =>
 						<TextField
 							{...params}
-							label='Search...'
+							label='Search Wiki...'
 							slotProps={{
 								input: {
 									...params.InputProps,
 									endAdornment: (
 										<>
-											{!wikiData ? <CircularProgress
-												color='inherit'
-												size={20}
-											/> : null}
+											{/*{false ? <CircularProgress*/}
+											{/*	color='inherit'*/}
+											{/*	size={20}*/}
+											{/*/> : null}*/}
 											{params.InputProps?.endAdornment}
 										</>
 									)

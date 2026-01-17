@@ -55,10 +55,6 @@ export default function SideMenuMobile({ open, toggleDrawer, tab, setTab }: Side
 						setTab={setTab}
 						tab={tab}
 					/>
-					<UserAccount
-						tab={tab}
-						setTab={setTab}
-					/>
 				</Stack>
 			</Stack>
 		</Drawer>

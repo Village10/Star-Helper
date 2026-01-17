@@ -6,17 +6,13 @@ import ListItemText from '@mui/material/ListItemText'
 import Stack from '@mui/material/Stack'
 import SettingsRoundedIcon from '@mui/icons-material/SettingsRounded'
 import InfoRoundedIcon from '@mui/icons-material/InfoRounded'
-import LocalFireDepartmentIcon from '@mui/icons-material/LocalFireDepartment'
-import EditNoteIcon from '@mui/icons-material/EditNote'
-import SearchIcon from '@mui/icons-material/Search'
-import PersonIcon from '@mui/icons-material/Person'
 import {Dispatch, SetStateAction} from "react";
+import {GridView, Home, MenuBook} from "@mui/icons-material";
 
 const mainListItems = [
-	{ text: 'Combat', icon: <LocalFireDepartmentIcon /> },
-	{ text: 'Characters', icon: <PersonIcon /> },
-	{ text: 'Notes', icon: <EditNoteIcon /> },
-	{ text: 'Search', icon: <SearchIcon /> }
+	{ text: 'Home', icon: <Home/> },
+	{ text: 'Layouts', icon: <GridView/> },
+	{ text: 'Wiki', icon: <MenuBook/> },
 ]
 
 const secondaryListItems = [

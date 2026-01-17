@@ -1,4 +1,4 @@
-import Grid from '@mui/material/Grid2'
+import Grid from '@mui/material/Grid'
 import { FormControlLabel } from '@mui/material'
 import Switch from '@mui/material/Switch'
 
@@ -10,6 +10,9 @@ export default function ConfirmationSettings() {
 
 	const [reRender, setReRender] = useState(false)
 
+	if (!storage('get', '', 'confirmations')) {
+		return null
+	}
 	return (
 		<Grid
 			size={{ xs: 12, sm: 6, lg: 4 }}

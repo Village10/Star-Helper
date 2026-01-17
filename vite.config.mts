@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
 	plugins: [react()],
 	define: {
-		__APP_NAME__: JSON.stringify('DM Helper 5e'),
-		__APP_VERSION__: JSON.stringify('1.0.0')
+		__APP_NAME__: JSON.stringify('Star Helper'),
+		__APP_VERSION__: JSON.stringify('0.1.0')
 	}
 })

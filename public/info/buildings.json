@@ -1,0 +1,208 @@
+{
+    "Base Core": {
+        "width": 4,
+        "length": 4,
+        "price": 1,
+        "resource": "Meteorite Heart"
+    },
+    "Habitat": {
+        "width": 5,
+        "length": 6,
+        "price": 20,
+        "resource": "Basic Building Material"
+    },
+    "Large Habitat": {
+        "width": 6,
+        "length": 10,
+        "price": 40,
+        "resource": "quartzBuildingMaterial"
+    },
+    "Airlock": {
+        "price": 10,
+        "resource": "Basic Building Material"
+    },
+    "Viewport": {
+        "price": 10,
+        "resource": "Basic Building Material"
+    },
+    "Vertical Connector": {
+        "price": 10,
+        "resource": "Basic Building Material"
+    },
+    "Horizontal Connector": {
+        "price": 10,
+        "resource": "Basic Building Material"
+    },
+    "Analyzing Station": {
+        "price": 25,
+        "resource": "Basic Building Material"
+    },
+    "Corporate Terminal": {
+        "price": 100,
+        "resource": "Basic Building Material"
+    },
+    "Regeneration Chamber": {
+        "price": 100,
+        "resource": "Basic Building Material"
+    },
+    "Equipment Upgrade Station": {
+        "price": 120,
+        "resource": "Basic Building Material"
+    },
+    "Recipe Station": {
+        "price": 100,
+        "resource": "Basic Building Material"
+    },
+    "LEM Station": {
+        "price": 150,
+        "resource": "Basic Building Material"
+    },
+    "Basic Item Printer": {
+        "price": ,
+        "resource": "Basic Building Material"
+    },
+    "Personal Storage": {
+        "price": ,
+        "resource": "Basic Building Material"
+    },
+    "Solar Generator": {
+        "width": 2,
+        "length": 2,
+        "price": 40,
+        "resource": "Basic Building Material"
+    },
+    "Wind Turbine": {
+        "width": 4,
+        "length": 4,
+        "price": 400,
+        "resource": "Basic Building Material"
+    },
+    "Ore Excavator": {
+        "width": 5,
+        "length": 8,
+        "price": 80,
+        "resource": "Basic Building Material"
+    },
+    "Helium-3 Extractor": {
+        "width": 7,
+        "length": 7,
+        "price": 250,
+        "resource": "Basic Building Material"
+    },
+    "Smelter": {
+        "width": 3,
+        "length": 4,
+        "price": 100,
+        "resource": "Basic Building Material"
+    },
+    "Furnace": {
+        "width": 3,
+        "length": 4,
+        "price": 200,
+        "resource": "Basic Building Material"
+    },
+    "Fabricator": {
+        "width": 3,
+        "length": 3,
+        "price": 140,
+        "resource": "Basic Building Material"
+    },
+    "Rail v.1": {
+        "price": 1,
+        "resource": "Basic Building Material"
+    },
+    "Rail v.2": {
+        "price": 3,
+        "resource": "Basic Building Material"
+    },
+    "Rail Support": {
+        "width": 1,
+        "length": 1,
+        "price": 5,
+        "resource": "Basic Building Material"
+    },
+    "Rail Modulator 3": {
+        "width": 1,
+        "length": 1,
+        "price": 10,
+        "resource": "Basic Building Material"
+    },
+    "Rail Connector": {
+        "width": 1,
+        "length": 1,
+        "price": 10,
+        "resource": "Basic Building Material"
+    },
+    "Multirail 3": {
+        "width": 1,
+        "length": 1,
+        "price": 10,
+        "resource": "Basic Building Material"
+    },
+    "Orbital Cargo Launcher": {
+        "width": 2,
+        "length": 2,
+        "price": 120,
+        "resource": "Basic Building Material"
+    },
+    "Cargo Dispatcher": {
+        "width": 4,
+        "length": 4,
+        "price": 50,
+        "resource": "Intermediate Building Material"
+    },
+    "Cargo Reciever": {
+        "width": 4,
+        "length": 4,
+        "price": 120,
+        "resource": "Intermediate Building Material"
+    },
+    "Storage Depot v.1": {
+        "width": 2,
+        "length": 2,
+        "price": 100,
+        "resource": "Basic Building Material"
+    },
+    "Supported Platform": {
+        "width": 1,
+        "length": 1,
+        "price": 1,
+        "resource": "Basic Building Material"
+    },
+    "Pillar Support": {
+        "width": 1,
+        "length": 1,
+        "price": 1,
+        "resource": "Basic Building Material"
+    },
+    "Platform": {
+        "width": 1,
+        "length": 1,
+        "price": 1,
+        "resource": "Basic Building Material"
+    },
+    "Shallow Stairs": {
+        "width": 1,
+        "length": 1,
+        "price": 1,
+        "resource": "Basic Building Material"
+    },
+    "Stairs": {
+        "width": 1,
+        "length": 1,
+        "price": 1,
+        "resource": "Basic Building Material"
+    },
+    "Extendable walkway": {
+        "price": 10,
+        "resource": "Basic Building Material"
+    },
+    "Safety Barrier": {
+        "price": 1,
+        "resource": "Basic Building Material"
+    },
+    "Ladder": {
+        "price": 1,
+        "resource": "Basic Building Material"
+    }
+}

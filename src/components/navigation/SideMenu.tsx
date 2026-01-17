@@ -45,10 +45,6 @@ export default function SideMenu({ tab, setTab }: SideMenuProps) {
 				tab={tab}
 				setTab={setTab}
 			/>
-			<UserAccount
-				tab={tab}
-				setTab={setTab}
-			/>
 		</Drawer>
 	)
 }

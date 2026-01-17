@@ -1,4 +1,4 @@
-import { Theme, alpha, Components } from '@mui/material/styles'
+import { Theme, Components } from '@mui/material/styles'
 import { svgIconClasses } from '@mui/material/SvgIcon'
 import { typographyClasses } from '@mui/material/Typography'
 import { buttonBaseClasses } from '@mui/material/ButtonBase'
@@ -25,7 +25,7 @@ export const dataDisplayCustomizations: Components<Theme> = {
 				[`& .${svgIconClasses.root}`]: {
 					width: '1rem',
 					height: '1rem',
-					color: theme.palette.text.secondary
+					color: theme.vars.palette.text.secondary
 				},
 				[`& .${typographyClasses.root}`]: {
 					fontWeight: 500
@@ -34,19 +34,19 @@ export const dataDisplayCustomizations: Components<Theme> = {
 					display: 'flex',
 					gap: 8,
 					padding: '2px 8px',
-					borderRadius: theme.shape.borderRadius,
+					borderRadius: theme.vars.shape.borderRadius,
 					opacity: 0.7,
 					'&.Mui-selected': {
 						opacity: 1,
-						backgroundColor: alpha(theme.palette.action.selected, 0.3),
+						backgroundColor: theme.alpha(theme.vars.palette.action.selected, 0.3),
 						[`& .${svgIconClasses.root}`]: {
-							color: theme.palette.text.primary
+							color: theme.vars.palette.text.primary
 						},
 						'&:focus-visible': {
-							backgroundColor: alpha(theme.palette.action.selected, 0.3)
+							backgroundColor: theme.alpha(theme.vars.palette.action.selected, 0.3)
 						},
 						'&:hover': {
-							backgroundColor: alpha(theme.palette.action.selected, 0.5)
+							backgroundColor: theme.alpha(theme.vars.palette.action.selected, 0.5)
 						}
 					},
 					'&:focus-visible': {

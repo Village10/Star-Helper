@@ -1,0 +1,310 @@
+{
+     "Wolfram Ore": {
+          "machine": "Ore Excavator",
+          "amount": "2",
+          "time": "2",
+          "recipe": []
+     },
+     "Titanium Ore": {
+          "machine": "Ore Excavator",
+          "amount": "2",
+          "time": "2",
+          "recipe": []
+     },
+     "Calcium Ore": {
+          "machine": "Ore Excavator",
+          "amount": "2",
+          "time": "2",
+          "recipe": []
+     },
+     "Helium-3": {
+          "machine": "Helium-3 Extractor",
+          "amount": "8",
+          "time": "2",
+          "recipe": []
+     },
+     "Sulfur Ore": {
+          "machine": "Ore Excavator",
+          "amount": "2",
+          "time": "2",
+          "recipe": []
+     },
+     "Wolfram Bar": {
+          "machine": "Smelter",
+          "amount": "2",
+          "time": "2",
+          "recipe": [
+               "Wolfram Ore",
+               "Wolfram Ore"
+          ]
+     },
+     "Titanium Bar": {
+          "machine": "Smelter",
+          "amount": "2",
+          "time": "2",
+          "recipe": [
+               "Titanium Ore",
+               "Titanium Ore"
+          ]
+     },
+     "Calcium Block": {
+          "machine": "Smelter",
+          "amount": "2",
+          "time": "2",
+          "recipe": [
+               "Calcium Ore",
+               "Calcium Ore"
+          ]
+     },
+     "Basic Building Material": {
+          "machine": "Fabricator",
+          "amount": "10",
+          "time": "2",
+          "recipe": [
+               "Wolfram Ore",
+               "Titanium Ore"
+          ]
+     },
+     "Pistol Ammo": {
+          "machine": "Fabricator",
+          "amount": "25",
+          "time": "4",
+          "recipe": [
+               "Basic Building Material",
+               "Basic Building Material",
+               "Basic Building Material",
+               "Basic Building Material",
+               "Basic Building Material",
+               "Basic Building Material",
+               "Basic Building Material",
+               "Basic Building Material",
+               "Basic Building Material",
+               "Basic Building Material",
+               "Basic Building Material",
+               "Basic Building Material",
+               "Basic Building Material",
+               "Basic Building Material"
+          ]
+     },
+     "Titanium Rod": {
+          "machine": "Fabricator",
+          "amount": "1",
+          "time": "2",
+          "recipe": [
+               "Titanium Bar"
+          ]
+     },
+     "Wolfram Wire": {
+          "machine": "Fabricator",
+          "amount": "2",
+          "time": "4",
+          "recipe": [
+               "Wolfram Bar"
+          ]
+     },
+     "Calcite Sheets": {
+          "machine": "Fabricator",
+          "amount": "2",
+          "time": "2",
+          "recipe": [
+               "Calcium Block"
+          ]
+     },
+     "Titanium Beam": {
+          "machine": "Fabricator",
+          "amount": "1",
+          "time": "3",
+          "recipe": [
+               "Titanium Bar"
+          ]
+     },
+     "Titanium Sheet": {
+          "machine": "Fabricator",
+          "amount": "2",
+          "time": "2",
+          "recipe": [
+               "Titanium Bar"
+          ]
+     },
+     "Wolfram Plate": {
+          "machine": "Fabricator",
+          "amount": "1",
+          "time": "1",
+          "recipe": [
+               "Wolfram Bar"
+          ]
+     },
+     "Rotor": {
+          "machine": "Fabricator",
+          "amount": "1",
+          "time": "6",
+          "recipe": [
+               "Titanium Rod",
+               "Titanium Rod",
+               "Wolfram Wire",
+               "Wolfram Wire"
+          ]
+     },
+     "Tube": {
+          "machine": "Fabricator",
+          "amount": "2",
+          "time": "2",
+          "recipe": [
+               "Titanium Rod",
+               "Titanium Sheet"
+          ]
+     },
+     "Stabilizer": {
+          "machine": "Fabricator",
+          "amount": "1",
+          "time": "6",
+          "recipe": [
+               "Rotor",
+               "Titanium Rod"
+          ]
+     },
+     "Stator": {
+          "machine": "Fabricator",
+          "amount": "1",
+          "time": "3",
+          "recipe": [
+               "Titanium Housing",
+               "Titanium Housing",
+               "Wolfram Wire"
+          ]
+     },
+     "Applicator": {
+          "machine": "Fabricator",
+          "amount": "1",
+          "time": "4",
+          "recipe": [
+               "Tube",
+               "Tube",
+               "Tube",
+               "Tube",
+               "Tube",
+               "Tube",
+               "Tube",
+               "Tube",
+               "Glass",
+               "Glass"
+          ]
+     },
+     "Wolfram Powder": {
+          "machine": "Furnace",
+          "amount": "3",
+          "time": "2",
+          "recipe": [
+               "Wolfram Bar"
+          ]
+     },
+     "Calcium Powder": {
+          "machine": "Furnace",
+          "amount": "3",
+          "time": "3",
+          "recipe": [
+               "Calcium Block"
+          ]
+     },
+     "Ceramics": {
+          "machine": "Furnace",
+          "amount": "2",
+          "time": "2",
+          "recipe": [
+               "Calcite Sheets",
+               "Wolfram Powder"
+          ]
+     },
+     "Titanium Housing": {
+          "machine": "Furnace",
+          "amount": "1",
+          "time": "2",
+          "recipe": [
+               "Titanium Beam",
+               "Titanium Sheet",
+               "Titanium Sheet"
+          ]
+     },
+     "Glass": {
+          "machine": "Furnace",
+          "amount": "1",
+          "time": "3",
+          "recipe": [
+               "Helium-3",
+               "Calcium Powder",
+               "Calcium Powder"
+          ]
+     },
+     "Inductor": {
+          "machine": "Furnace",
+          "amount": "1",
+          "time": "3",
+          "recipe": [
+               "Tube",
+               "Tube",
+               "Wolfram Wire",
+               "Ceramics",
+               "Ceramics"
+          ]
+     },
+     "Heat Resistant Sheet": {
+          "machine": "Furnace",
+          "amount": "1",
+          "time": "4",
+          "recipe": [
+               "Wolfram Plate",
+               "Titanium Sheet",
+               "Titanium Sheet",
+               "Glass"
+          ]
+     },
+     "Synthetic Silicon": {
+          "machine": "Furnace",
+          "amount": "2",
+          "time": "2",
+          "recipe": [
+               "Calcium Powder",
+               "Calcium Powder",
+               "Helium-3",
+               "Ceramics",
+               "Ceramics"
+          ]
+     },
+     "Electronics": {
+          "machine": "Furnace",
+          "amount": "1",
+          "time": "5",
+          "recipe": [
+               "Synthetic Silicon",
+               "Synthetic Silicon",
+               "Inductor",
+               "Stator"
+          ]
+     },
+     "Chemicals": {
+          "machine": "Furnace",
+          "amount": "2",
+          "time": "2",
+          "recipe": [
+               "Synthetic Silicon",
+               "Wolfram Powder",
+               "Wolfram Powder",
+               "Wolfram Powder",
+               "Helium-3"
+          ]
+     },
+     "Hardening Agent": {
+          "machine": "Furnace",
+          "amount": "2",
+          "time": "4",
+          "recipe": [
+               "Sulfiric Acid",
+               "Sulfiric Acid",
+               "Sulfiric Acid",
+               "Sulfiric Acid",
+               "Sulfiric Acid",
+               "Synthetic Silicon",
+               "Applicator"
+          ]
+     }
+}

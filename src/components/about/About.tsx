@@ -65,16 +65,6 @@ export default function About() {
 					/>
 				</a>
 				<a
-					href="https://dnd.wizards.com"
-					target="_blank"
-					rel="noopener noreferrer"
-				>
-					<img
-						src={'https://img.shields.io/badge/-D&D-ED1C24?logo=dungeonsanddragons&logoColor=' + secondary + '&labelColor=' + primary + '&style=for-the-badge'}
-						alt="D&D"
-					/>
-				</a>
-				<a
 					href="https://nodejs.org/en"
 					target="_blank"
 					rel="noopener noreferrer"
@@ -88,17 +78,17 @@ export default function About() {
 					style={{ flexBasis: '100%' }}
 				/>
 				<a
-					href="https://github.com/Village10/DM-Helper/releases"
+					href="https://github.com/Village10/Star-Helper/releases"
 					target="_blank"
 					rel="noopener noreferrer"
 				>
 					<img
-						src={'https://img.shields.io/github/v/release/Village10/DM-Helper?include_prereleases&logoColor=' + secondary + '&labelColor=' + primary + '&style=for-the-badge'}
+						src={'https://img.shields.io/github/v/release/Village10/Star-Helper?include_prereleases&logoColor=' + secondary + '&labelColor=' + primary + '&style=for-the-badge'}
 						alt="GitHub release"
 					/>
 				</a>
 				<a
-					href="https://DM-Helper.duckdns.org:3000"
+					href="https://star-rupture.web.app"
 					target="_blank"
 					rel="noopener noreferrer"
 				>
@@ -108,33 +98,14 @@ export default function About() {
 					/>
 				</a>
 				<a
-					href="https://github.com/Village10/DM-Helper/releases"
+					href="https://github.com/Village10/Star-Helper/releases"
 				>
 					<img
-						src={'https://img.shields.io/github/repo-size/Village10/DM-Helper?include_prereleases&logoColor=' + secondary + '&labelColor=' + primary + '&style=for-the-badge'}
+						src={'https://img.shields.io/github/repo-size/Village10/Star-Helper?include_prereleases&logoColor=' + secondary + '&labelColor=' + primary + '&style=for-the-badge'}
 						alt="Repo size"
 					/>
 				</a>
 			</div>
-			<Typography
-				variant="h3"
-				align="center"
-			>
-				<strong>Disclaimers</strong>
-			</Typography>
-			{__APP_NAME__} is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed
-			by Wizards.
-			Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
-			<br/><br/>
-			Search data adapted from the {' '}
-			<Link
-				href='http://dnd2024.wikidot.com'
-				target='_blank'
-			>
-				Dnd 2024 Wikidot
-			</Link>
-			, licensed under Creative Commons Attribution-ShareAlike 3.0 License.
-			Original data may have been modified for this application.
 		</div>
 	)
 }
