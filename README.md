@@ -8,5 +8,5 @@
     <a href="https://github.com/Village10/Star-Helper/releases" target="_blank"><img src="https://img.shields.io/github/v/release/Village10/DM-Helper?include_prereleases&labelColor=black&style=for-the-badge" alt="release"></a>
     <a href="https://star-helper.web.app" target="_blank"><img src="https://img.shields.io/badge/Website-URL-green?&labelColor=black&style=for-the-badge" alt="release"></a>
     <img src="https://img.shields.io/github/repo-size/Village10/Star-Helper?include_prereleases&labelColor=black&style=for-the-badge" alt="release">
-    <h3>A desktop app and website to help with Star Rupture.</h3>
+    <h3>A website to help plan Star Rupture layouts.</h3>
 </div>
